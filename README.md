@@ -173,7 +173,7 @@ git clone https://github.com/redoan285/next_Level_A_2_part_1.git
 Navigate to the project directory:
 
 ```bash
-cd eventhive
+cd next_Level_A_2_part_1
 ```
 
 ### 2. Install Dependencies
