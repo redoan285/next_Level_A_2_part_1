@@ -1,6 +1,7 @@
 {
   "name": "eventhive",
   "version": "1.0.0",
+  "type": "module",
   "description": "EventHive - Event & Ticket Booking Platform (Express 5 + TypeScript + PostgreSQL)",
   "main": "dist/server.js",
   "scripts": {

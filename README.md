@@ -8,7 +8,7 @@ The application is built with Node.js, Express.js, TypeScript, and PostgreSQL us
 
 ## Live Deployment
 
-**Live API URL:** Not deployed yet — add the public Render, Railway, or Vercel URL before submission.
+**Live API URL:** https://eventhive-ruby.vercel.app
 
 **GitHub Repository:** https://github.com/redoan285/next_Level_A_2_part_1
 
