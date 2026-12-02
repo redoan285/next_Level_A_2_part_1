@@ -42,7 +42,9 @@ const totalSeats = z
   .number({ required_error: "total_seats is required", invalid_type_error: "Must be a number" })
   .int("Must be an integer")
   .min(1, "Must be greater than 0")
-  .max(1000000, "Must be at most 1000000");
+  
+  
+
 
 const price = z
   .number({ required_error: "price is required", invalid_type_error: "Must be a number" })
