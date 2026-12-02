@@ -5,8 +5,9 @@
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch ./src/server.ts",
-    "build": "tsc",
-    "start": "npm run build && node dist/server.js"
+    "start": "node dist/server.js",
+    "build": "tsup"
+
   },
   "keywords": [],
   "author": "",
