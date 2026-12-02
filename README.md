@@ -917,7 +917,7 @@ The API returns consistent JSON error responses without exposing database querie
 
 ---
 
-## Interview Video
+<!-- ## Interview Video
 
 **Technical Interview Video Link:**
 
@@ -942,7 +942,7 @@ Recording requirements:
 - Each answer should be 2–4 minutes.
 - Upload to Google Drive with "Anyone with the link" access or YouTube as an Unlisted video.
 
----
+--- -->
 
 ## Deployment
 
