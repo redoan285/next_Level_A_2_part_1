@@ -6,8 +6,7 @@ import AppError from "../utils/AppError";
 
 const ALL_ROLES: Role[] = ["attendee", "organizer"];
 
-// auth()            -> any authenticated user
-// auth("organizer") -> only organizers
+
 const auth = (...roles: Role[]) => {
   return (req: Request, res: Response, next: NextFunction) => {
     // 1-> Check if the token exists (Bearer <token> or <token>)

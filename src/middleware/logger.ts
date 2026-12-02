@@ -5,7 +5,7 @@ const logger = (req: Request, res: Response, next: NextFunction) => {
   const log = `\nMethod : ${req.method} | URL : ${req.url} | Time : ${Date.now()}\n`;
 
   fs.appendFile("logger.txt", log, () => {
-    // logging failure must never break a request
+    
   });
   next();
 };

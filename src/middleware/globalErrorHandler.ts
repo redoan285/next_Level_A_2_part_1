@@ -22,7 +22,7 @@ const globalErrorHandler = (
     });
   }
 
-  // Malformed JSON / oversized payload from express.json()
+  //* Malformed JSON / oversized payload from express.json()
   if (err?.type === "entity.parse.failed") {
     return res.status(400).json({ success: false, message: "Invalid JSON body" });
   }
@@ -30,13 +30,13 @@ const globalErrorHandler = (
     return res.status(400).json({ success: false, message: "Request body too large" });
   }
 
-  // Postgres unique violation
+  //* Postgres unique violation
   if (err?.code === "23505") {
     return res.status(409).json({ success: false, message: "Resource already exists" });
   }
 
   console.error(err);
-  // Never expose stack traces or raw SQL errors
+  //* Never expose stack traces or raw SQL errors
   res.status(500).json({
     success: false,
     message: "Internal Server Error",
