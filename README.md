@@ -12,7 +12,7 @@ The application is built with Node.js, Express.js, TypeScript, and PostgreSQL us
 
 **GitHub Repository:** https://github.com/redoan285/next_Level_A_2_part_1
 
-**Interview Video:** Not recorded yet — add the public Google Drive or unlisted YouTube URL before submission.
+**Interview Video:** https://drive.google.com/drive/folders/1KBWOrkAxCPYpC4ypCYt7GfClWzDqr09n
 
 > The live deployment and interview video are required submission items and must be completed before submitting.
 
