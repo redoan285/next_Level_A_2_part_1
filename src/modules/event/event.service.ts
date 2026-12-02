@@ -52,7 +52,7 @@ const updateEventFromDB = async (
     if (!event) {
       throw new AppError(404, "Event not found");
     }
-    if (event.organizer_id !== user.id) {
+    if (user.role !== "organizer" || event.organizer_id !== user.id) {
       throw new AppError(403, "You can only modify your own events");
     }
 
@@ -79,7 +79,7 @@ const deleteEventFromDB = async (id: number, user: IAuthUser) => {
     if (!event) {
       throw new AppError(404, "Event not found");
     }
-    if (event.organizer_id !== user.id) {
+    if (user.role !== "organizer" || event.organizer_id !== user.id) {
       throw new AppError(403, "You can only delete your own events");
     }
 

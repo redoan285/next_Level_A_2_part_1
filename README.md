@@ -8,13 +8,13 @@ The application is built with Node.js, Express.js, TypeScript, and PostgreSQL us
 
 ## Live Deployment
 
-**Live API URL:** `YOUR_LIVE_DEPLOYMENT_URL`
+**Live API URL:** Not deployed yet — add the public Render, Railway, or Vercel URL before submission.
 
-**GitHub Repository:** `YOUR_PUBLIC_GITHUB_REPOSITORY_URL`
+**GitHub Repository:** https://github.com/redoan285/next_Level_A_2_part_1
 
-**Interview Video:** `YOUR_PUBLIC_INTERVIEW_VIDEO_URL`
+**Interview Video:** Not recorded yet — add the public Google Drive or unlisted YouTube URL before submission.
 
-> Replace the placeholder links above with your actual public URLs before submission.
+> The live deployment and interview video are required submission items and must be completed before submitting.
 
 ---
 
@@ -167,7 +167,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_PUBLIC_GITHUB_REPOSITORY_URL
+git clone https://github.com/redoan285/next_Level_A_2_part_1.git
 ```
 
 Navigate to the project directory:
@@ -921,7 +921,7 @@ The API returns consistent JSON error responses without exposing database querie
 
 **Technical Interview Video Link:**
 
-`YOUR_PUBLIC_INTERVIEW_VIDEO_URL`
+Not recorded yet — add the public Google Drive or unlisted YouTube URL before submission.
 
 The assignment requires answering any two technical interview questions.
 
@@ -964,9 +964,9 @@ Configure the production environment variables in your hosting provider before d
 
 ## Author
 
-**Name:** YOUR NAME
+**Name:** MD Redoan
 
-**GitHub:** YOUR GITHUB PROFILE URL
+**GitHub:** https://github.com/redoan285
 
 **Project:** EventHive – Event & Ticket Booking Platform
 

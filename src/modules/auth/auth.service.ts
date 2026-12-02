@@ -17,12 +17,24 @@ const signupUserIntoDB = async (payload: ISignupPayload) => {
 
   const hashPassword = await bcrypt.hash(payload.password, SALT_ROUNDS);
 
-  return authRepository.create({
-    name: payload.name,
-    email: payload.email,
-    password: hashPassword,
-    role: payload.role ?? "attendee",
-  });
+  try {
+    return await authRepository.create({
+      name: payload.name,
+      email: payload.email,
+      password: hashPassword,
+      role: payload.role ?? "attendee",
+    });
+  } catch (error: unknown) {
+    if (
+      typeof error === "object" &&
+      error !== null &&
+      "code" in error &&
+      error.code === "23505"
+    ) {
+      throw new AppError(409, "Email already registered");
+    }
+    throw error;
+  }
 };
 
 const loginUserIntoDB = async (payload: ILoginPayload) => {

@@ -8,7 +8,10 @@ export const idParamSchema = z.object({
     .string()
     .regex(/^\d+$/, "Must be a positive integer")
     .refine(
-      (v) => Number.isSafeInteger(Number(v)) && Number(v) > 0,
+      (v) =>
+        Number.isSafeInteger(Number(v)) &&
+        Number(v) > 0 &&
+        Number(v) <= MAX_PG_INT,
       "Must be a valid positive integer",
     ),
 });
