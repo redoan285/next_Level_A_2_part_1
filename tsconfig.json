@@ -5,9 +5,9 @@
     "outDir": "./dist",
 
     // Environment Settings
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
-    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "target": "esnext",
     "types": ["node"],
     "esModuleInterop": true,
     "sourceMap": true,
